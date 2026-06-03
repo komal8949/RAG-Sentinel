@@ -1,0 +1,26 @@
+[
+  {
+    "alert_id": "AL-9001",
+    "ts": "2025-11-14T02:38:00Z",
+    "severity": "critical",
+    "type": "anomalous_data_access",
+    "host": "billing-db-01",
+    "detail": "Service account svc-billing read 1200 customer rows in 40s, 30x baseline."
+  },
+  {
+    "alert_id": "AL-9002",
+    "ts": "2025-11-14T02:41:00Z",
+    "severity": "high",
+    "type": "host_isolation",
+    "host": "billing-db-01",
+    "detail": "Automated containment isolated host after anomaly threshold breach."
+  },
+  {
+    "alert_id": "AL-9050",
+    "ts": "2026-01-09T11:02:00Z",
+    "severity": "medium",
+    "type": "mfa_disabled",
+    "host": "vpn-gw-02",
+    "detail": "Privileged user disabled MFA temporarily; auto re-enabled after 1h."
+  }
+]

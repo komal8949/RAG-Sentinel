@@ -1,0 +1,6 @@
+employee_id,name,department,title,location,manager_id
+E001,Alice Chen,ENG,Staff Engineer,Berlin,E010
+E002,Bayo Okoro,FINANCE,Financial Analyst,London,E011
+E003,Chen Wei,IT_SECURITY,Security Engineer,Singapore,E012
+E004,Dana Ruiz,HR,HR Business Partner,Madrid,E013
+E005,Evan Park,SALES,Account Executive,New York,E014

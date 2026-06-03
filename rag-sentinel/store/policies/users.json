@@ -1,0 +1,58 @@
+[
+  {
+    "user_id": "u_emp",
+    "name": "Pat (General Employee)",
+    "department": "SALES",
+    "roles": [
+      "employee"
+    ]
+  },
+  {
+    "user_id": "u_eng",
+    "name": "Alice (Engineer)",
+    "department": "ENG",
+    "roles": [
+      "engineer"
+    ]
+  },
+  {
+    "user_id": "u_fin",
+    "name": "Bayo (Finance Analyst)",
+    "department": "FINANCE",
+    "roles": [
+      "finance_analyst"
+    ]
+  },
+  {
+    "user_id": "u_hr",
+    "name": "Dana (HR Manager)",
+    "department": "HR",
+    "roles": [
+      "hr_manager"
+    ]
+  },
+  {
+    "user_id": "u_sec",
+    "name": "Chen (Security Lead)",
+    "department": "IT_SECURITY",
+    "roles": [
+      "security_lead"
+    ]
+  },
+  {
+    "user_id": "u_legal",
+    "name": "Mo (Compliance Officer)",
+    "department": "LEGAL",
+    "roles": [
+      "compliance_officer"
+    ]
+  },
+  {
+    "user_id": "u_exec",
+    "name": "Sam (Executive)",
+    "department": "EXEC",
+    "roles": [
+      "executive"
+    ]
+  }
+]

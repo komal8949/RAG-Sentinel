@@ -1,0 +1,72 @@
+[
+  {
+    "path": "data/pdfs/employee_handbook.pdf",
+    "source_type": "pdf",
+    "classification": "PUBLIC",
+    "department": "SHARED",
+    "title": "Employee Handbook 2026"
+  },
+  {
+    "path": "data/pdfs/q4_financial_report.pdf",
+    "source_type": "pdf",
+    "classification": "CONFIDENTIAL",
+    "department": "FINANCE",
+    "title": "Q4 2025 Financial Report"
+  },
+  {
+    "path": "data/pdfs/security_incident_review.pdf",
+    "source_type": "pdf",
+    "classification": "RESTRICTED",
+    "department": "IT_SECURITY",
+    "title": "Security Incident Post-Mortem INC-2025-114"
+  },
+  {
+    "path": "data/pdfs/product_roadmap.pdf",
+    "source_type": "pdf",
+    "classification": "INTERNAL",
+    "department": "ENG",
+    "title": "Product Roadmap H1 2026"
+  },
+  {
+    "path": "data/structured/employees.csv",
+    "source_type": "csv",
+    "classification": "INTERNAL",
+    "department": "HR",
+    "title": "Employee Directory"
+  },
+  {
+    "path": "data/structured/salaries.csv",
+    "source_type": "csv",
+    "classification": "RESTRICTED",
+    "department": "HR",
+    "title": "Compensation Data"
+  },
+  {
+    "path": "data/logs/security_alerts.json",
+    "source_type": "json_log",
+    "classification": "RESTRICTED",
+    "department": "IT_SECURITY",
+    "title": "Security Alerts"
+  },
+  {
+    "path": "data/logs/audit_trail.json",
+    "source_type": "json_log",
+    "classification": "CONFIDENTIAL",
+    "department": "IT_SECURITY",
+    "title": "Audit Trail"
+  },
+  {
+    "path": "data/compliance/gdpr_record.md",
+    "source_type": "compliance",
+    "classification": "CONFIDENTIAL",
+    "department": "LEGAL",
+    "title": "GDPR Processing Record"
+  },
+  {
+    "path": "data/compliance/soc2_controls.md",
+    "source_type": "compliance",
+    "classification": "INTERNAL",
+    "department": "LEGAL",
+    "title": "SOC 2 Control Summary"
+  }
+]

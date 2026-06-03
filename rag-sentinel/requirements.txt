@@ -1,0 +1,23 @@
+# Core (required) — runs fully offline with the TF-IDF backend
+numpy
+scikit-learn
+rank_bm25
+pypdf
+reportlab
+
+# API + web console
+fastapi
+uvicorn
+
+# Streamlit console (alternative UI): streamlit run streamlit_app.py
+streamlit
+
+# Optional: higher-quality semantic embeddings
+#   pip install sentence-transformers
+#   export EMBEDDING_BACKEND=sentence-transformers
+# sentence-transformers
+
+# Optional: LLM-generated answers (otherwise extractive fallback is used)
+#   pip install anthropic
+#   export ANTHROPIC_API_KEY=sk-...
+# anthropic

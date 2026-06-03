@@ -1,0 +1,88 @@
+{
+  "roles": {
+    "employee": {
+      "max_clearance": "PUBLIC",
+      "allowed_departments": [],
+      "allowed_source_types": [
+        "pdf",
+        "compliance"
+      ]
+    },
+    "engineer": {
+      "max_clearance": "INTERNAL",
+      "allowed_departments": [
+        "ENG"
+      ],
+      "allowed_source_types": [
+        "pdf",
+        "json_log",
+        "compliance"
+      ]
+    },
+    "finance_analyst": {
+      "max_clearance": "CONFIDENTIAL",
+      "allowed_departments": [
+        "FINANCE"
+      ],
+      "allowed_source_types": [
+        "pdf",
+        "csv",
+        "compliance"
+      ]
+    },
+    "hr_manager": {
+      "max_clearance": "RESTRICTED",
+      "allowed_departments": [
+        "HR"
+      ],
+      "allowed_source_types": [
+        "pdf",
+        "csv",
+        "compliance"
+      ]
+    },
+    "security_lead": {
+      "max_clearance": "RESTRICTED",
+      "allowed_departments": [
+        "IT_SECURITY",
+        "ENG"
+      ],
+      "allowed_source_types": [
+        "pdf",
+        "csv",
+        "json_log",
+        "compliance"
+      ]
+    },
+    "compliance_officer": {
+      "max_clearance": "CONFIDENTIAL",
+      "allowed_departments": [
+        "LEGAL",
+        "FINANCE",
+        "HR"
+      ],
+      "allowed_source_types": [
+        "pdf",
+        "compliance",
+        "json_log"
+      ]
+    },
+    "executive": {
+      "max_clearance": "RESTRICTED",
+      "allowed_departments": [
+        "ENG",
+        "FINANCE",
+        "HR",
+        "IT_SECURITY",
+        "LEGAL",
+        "SALES"
+      ],
+      "allowed_source_types": [
+        "pdf",
+        "csv",
+        "json_log",
+        "compliance"
+      ]
+    }
+  }
+}

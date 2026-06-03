@@ -1,0 +1,26 @@
+[
+  {
+    "event_id": "EV-1",
+    "ts": "2026-01-10T09:00:00Z",
+    "actor": "E003",
+    "action": "rotated_credential",
+    "target": "svc-billing",
+    "result": "success"
+  },
+  {
+    "event_id": "EV-2",
+    "ts": "2026-01-10T09:05:00Z",
+    "actor": "E003",
+    "action": "applied_least_privilege",
+    "target": "svc-billing",
+    "result": "success"
+  },
+  {
+    "event_id": "EV-3",
+    "ts": "2026-01-11T14:20:00Z",
+    "actor": "E001",
+    "action": "deployed_rbac_service",
+    "target": "search-svc",
+    "result": "success"
+  }
+]
